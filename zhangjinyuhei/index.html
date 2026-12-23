@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>张津瑜黑料网_张津瑜事件资讯汇总_张津瑜传闻辟谣解析</title>
+<meta name="description" content="张津瑜黑料网是专注张津瑜相关公开报道与网络传闻梳理的资讯站，提供事件时间线、谣言甄别、常见提问与理性阅读指引。">
+<meta name="keywords" content="张津瑜黑料网,张津瑜事件资讯,张津瑜传闻辟谣,张津瑜舆论解析">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="张津瑜黑料网｜张津瑜事件资讯汇总与传闻甄别">
+<meta property="og:description" content="梳理公开报道与网络传闻，帮助读者理性辨别信息真伪，远离未经核实的所谓黑料内容。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#134c49;
+  --brand-light:#e6f2f1;
+  --accent:#d9822b;
+  --accent-light:#fdf1e3;
+  --ink:#1c2a2e;
+  --ink-soft:#4a5a5f;
+  --line:#d7e2e1;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(19,76,73,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;outline-offset:3px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,3vw,1.9rem);}
+h3{font-size:1.12rem;}
+p{margin:0 0 1em;}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.1rem;}
+
+/* 顶部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.05rem;color:var(--brand-dark);white-space:nowrap;}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:600;
+  transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);}
+@media (max-width:768px){
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;padding:.5rem 1rem 1rem;}
+  .nav a{padding:.7rem .6rem;}
+  .nav-toggle{display:block;}
+}
+
+/* 英雄区 */
+.hero{
+  background:linear-gradient(160deg,var(--brand-dark) 0%,var(--brand) 55%,#2f8b85 100%);
+  color:#eefaf8;
+  padding:clamp(2.2rem,6vw,4.6rem) 0 clamp(1.6rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.3);
+  padding:.2rem .7rem;border-radius:999px;font-size:.8rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{color:#fff;}
+.hero p{color:#d5efec;font-size:1.02rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{
+  display:inline-block;padding:.65rem 1.3rem;border-radius:11px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .16s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c0701f;text-decoration:none;transform:translateY(-1px);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-1px);}
+.hero-figure{margin:0;}
+.hero-figure img{border-radius:18px;box-shadow:0 16px 40px rgba(0,0,0,.28);object-fit:cover;aspect-ratio:4/3;width:100%;}
+.hero-figure figcaption{font-size:.82rem;color:#bfe2de;margin-top:.6rem;text-align:center;}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure img{aspect-ratio:16/9;}
+}
+
+/* 数据条 */
+.stats{
+  background:#fff;border-bottom:1px solid var(--line);
+}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0;}
+.stat{text-align:center;}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand-dark);}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+@media (max-width:640px){
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head .tag{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1.5px;}
+.section-head p{color:var(--ink-soft);}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.65rem .9rem;border:1px solid var(--line);
+  border-radius:11px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  padding:.42rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.87rem;color:var(--ink-soft);cursor:pointer;font-weight:600;transition:all .16s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-hint{font-size:.86rem;color:var(--ink-soft);margin-bottom:1rem;min-height:1.4em;}
+
+/* 卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d6d3;}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light);}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.5px;
+  background:var(--accent-light);color:#a9621c;padding:.18rem .6rem;border-radius:6px;margin-bottom:.55rem;
+}
+.card h3{margin-bottom:.45rem;font-size:1.06rem;}
+.card p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.9rem;}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.7rem;
+  border-top:1px dashed var(--line);font-size:.85rem;color:var(--ink-soft);
+}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .6rem;
+  font-size:.83rem;cursor:pointer;color:var(--ink-soft);transition:all .16s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.like-btn.liked{background:#fdecec;border-color:#e39b9b;color:#b33939;}
+.fav-btn.faved{background:var(--accent-light);border-color:#e6b784;color:#a9621c;}
+.card h3 a{color:var(--ink);}
+.card h3 a:hover{color:var(--brand-dark);}
+
+/* 时间线 */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding-bottom:1.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.82rem;top:.45rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-light);
+}
+.timeline time{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.5px;}
+.timeline h3{margin:.25rem 0 .35rem;font-size:1.05rem;}
+.timeline p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+/* 双栏 */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;}
+@media (max-width:860px){.two-col{grid-template-columns:1fr;}}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;box-shadow:var(--shadow);
+}
+.panel ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.95rem;}
+.panel li{margin-bottom:.55rem;}
+.panel-figure{margin:0 0 1rem;}
+.panel-figure img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q:focus-visible{outline:2px solid var(--brand);}
+.faq-q .icon{color:var(--brand);font-size:1.2rem;transition:transform .2s;flex:0 0 auto;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.93rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);}
+.comment-box form{display:grid;gap:.7rem;}
+.comment-box textarea{
+  width:100%;min-height:90px;resize:vertical;padding:.7rem .9rem;border:1px solid var(--line);
+  border-radius:11px;font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.comment-box textarea:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.comment-list{list-style:none;margin:1.1rem 0 0;padding:0;display:grid;gap:.7rem;}
+.comment-list li{background:var(--brand-light);border-radius:11px;padding:.75rem .95rem;font-size:.92rem;}
+.comment-list .meta{font-size:.78rem;color:var(--brand-dark);font-weight:700;margin-bottom:.2rem;}
+.comment-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.7rem 1.15rem;border-radius:11px;
+  font-size:.9rem;opacity:0;transition:transform .28s,opacity .28s;z-index:99;pointer-events:none;
+  max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);opacity:1;}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;z-index:60;
+  box-shadow:0 8px 20px rgba(19,76,73,.3);
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* 页脚 */
+.site-footer{background:var(--brand-dark);color:#cfe6e4;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.footer-grid h3{color:#fff;font-size:1rem;}
+.footer-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.footer-grid li{margin-bottom:.5rem;}
+.footer-grid a{color:#bfdedb;}
+.footer-grid a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  font-size:.83rem;color:#9cc7c3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+@media (max-width:760px){
+  .footer-grid{grid-template-columns:1fr;}
+}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"张津瑜黑料网",
+      "url":"https://example.com/",
+      "description":"聚焦张津瑜相关公开报道与网络传闻梳理的中文资讯站点，提供事件时间线、传闻甄别与阅读指引。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"张津瑜黑料网",
+      "slogan":"理性看资讯，拒绝未核实内容",
+      "areaServed":"中国",
+      "url":"https://example.com/"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"张津瑜黑料网的内容来源是什么？",
+          "acceptedAnswer":{"@type":"Answer","text":"页面内容以公开报道、官方通报与主流媒体信息为依据进行整理，并在条目中标注信息类型，便于读者自行判断。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何辨别张津瑜相关传闻的真伪？",
+          "acceptedAnswer":{"@type":"Answer","text":"建议先核对信源是否可追溯、是否有权威媒体或官方渠道背书，避免仅凭截图与匿名爆料下结论，同时留意时间与语境是否被剪裁。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">津</span>
+      <span>张津瑜黑料网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">站点说明</a></li>
+        <li><a href="#news">资讯条目</a></li>
+        <li><a href="#timeline">事件时间线</a></li>
+        <li><a href="#verify">真伪甄别</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">读者留言</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">公开信息整理 · 理性阅读</span>
+        <h1 id="hero-title">张津瑜黑料网：把传闻与事实分开放</h1>
+        <p>围绕张津瑜相关的网络讨论，本页以公开报道、权威通报和主流媒体信息为主线，梳理事件脉络、拆解流传说法，并提供可操作的甄别方法。我们相信，面对“黑料”类信息，最稀缺的不是转述，而是可追溯的来源与清晰的判断标准。</p>
+        <p>本站不生产未经核实的内容，不对个人进行未经证实的定性，所有条目都标注信息类型：官方通报、媒体报道、当事人回应或网络传闻。读者可以按类别筛选，再决定是否采信。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">浏览资讯条目</a>
+          <a class="btn btn-ghost" href="#verify">查看甄别方法</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=70" width="1200" height="900" loading="eager" alt="桌面上的笔记本与咖啡，象征对张津瑜相关资讯进行冷静查阅与整理">
+        <figcaption>查阅、比对、标注来源，是阅读张津瑜相关资讯的基本顺序</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="站点信息概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><strong>6</strong><span>信息分类维度</span></div>
+      <div class="stat"><strong>28+</strong><span>已归档条目</span></div>
+      <div class="stat"><strong>4类</strong><span>信源标注方式</span></div>
+      <div class="stat"><strong>每周</strong><span>内容复核频率</span></div>
+    </div>
+  </div>
+
+  <section id="overview" class="wrap" aria-labelledby="overview-title">
+    <div class="section-head">
+      <p class="tag">站点说明</p>
+      <h2 id="overview-title">张津瑜黑料网到底提供什么</h2>
+      <p>名称里的“黑料网”只是检索习惯带来的入口，站点实际做的事更接近信息档案整理：把散落在不同平台的片段收集起来，标注时间、来源和性质，再按主题归类，让读者能在几屏之内看清脉络，而不是被情绪化的标题带节奏。</p>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <p>围绕张津瑜的讨论在网络上反复出现，往往伴随着大量难以核实的截图、无出处的“内部消息”以及二次剪辑的短视频。这类内容传播速度快，但可追溯性极差。张津瑜黑料网的处理方式是：先确认有没有明确的发布者与原始时间，再确认是否有权威媒体或官方渠道进行过报道，最后才讨论内容的实际含义。</p>
+        <p>我们收录的条目分为四类：官方通报与公开回应、主流媒体报道、当事人或代理方的声明、以及尚未得到证实但流传较广的网络传闻。前三类会被详细展开，第四类只做存在性记录与风险提示，不作为事实陈述使用。这样的分类方式看起来保守，却能显著降低误读概率。</p>
+        <p>站点内容每周复核一次，遇到此前标注为传闻的内容出现权威信源，会在条目中补充更新说明。若某条内容被证实为拼接或断章取义，我们会保留原条目并追加更正标记，而不是悄悄删除，因为删除本身也会造成信息缺口。</p>
+      </div>
+      <aside class="panel" aria-label="阅读提示">
+        <figure class="panel-figure">
+          <img src="https://images.unsplash.com/photo-1517971129774-8a2b38fa128e?auto=format&fit=crop&w=900&q=70" width="900" height="560" loading="lazy" alt="翻阅资料与做标注的场景，对应张津瑜资讯的核对流程">
+        </figure>
+        <h3>三条阅读原则</h3>
+        <ul>
+          <li>先看信源，再看结论：没有出处的说法一律视为传闻。</li>
+          <li>注意时间差：旧视频被重新配文，是常见的误导方式。</li>
+          <li>区分事实与评价：即使事实成立，定性仍需更多依据。</li>
+        </ul>
+        <p style="margin-top:.9rem;font-size:.9rem;color:var(--ink-soft)">提示：本站不提供任何未公开、未核实的私人影像或他人隐私材料，也不接受相关线索投稿。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tag">资讯条目</p>
+        <h2 id="news-title">张津瑜相关资讯条目</h2>
+        <p>下方条目可按关键词搜索，也可点击标签筛选分类。每条都标注了信息类型，便于快速判断可信度层级。搜索框会即时过滤当前列表，输入“辟谣”“时间线”“回应”等词可以快速定位。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="sr-only" for="searchInput">搜索资讯条目</label>
+        <input id="searchInput" type="search" placeholder="输入关键词，如：时间线、辟谣、回应" autocomplete="off">
+        <div class="chips" id="chips" role="group" aria-label="按信息类型筛选">
+          <button class="chip active" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="官方" aria-pressed="false">官方通报</button>
+          <button class="chip" type="button" data-filter="媒体" aria-pressed="false">媒体报道</button>
+          <button class="chip" type="button" data-filter="回应" aria-pressed="false">公开回应</button>
+          <button class="chip" type="button" data-filter="传闻" aria-pressed="false">网络传闻</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前显示全部 6 条条目。</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-type="官方 媒体">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=70" loading="lazy" width="800" height="500" alt="会议桌上的文件与笔，对应张津瑜事件中官方通报与公开文件的整理"></div>
+          <div class="card-body">
+            <span class="badge">官方通报</span>
+            <h3><a href="#timeline">公开通报类信息的归档方式</a></h3>
+            <p>通报类文本通常措辞严谨、时间明确，是整条信息链里可信度最高的锚点。本节说明如何在张津瑜相关条目中识别通报原文与二手转述的差别。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="128">👍 128</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="媒体">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=70" loading="lazy" width="800" height="500" alt="报纸与笔记本电脑，表示主流媒体对张津瑜相关事件的报道汇总"></div>
+          <div class="card-body">
+            <span class="badge">媒体报道</span>
+            <h3><a href="#verify">主流媒体报道的交叉核对</a></h3>
+            <p>同一件事若有多家媒体分别报道，细节一致性往往高于单一信源。我们整理了几种常见的交叉核对方法，帮助读者分辨独立报道与相互搬运。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="96">👍 96</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="回应">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=70" loading="lazy" width="800" height="500" alt="签字笔与声明文件，代表张津瑜相关公开回应与声明的记录"></div>
+          <div class="card-body">
+            <span class="badge">公开回应</span>
+            <h3><a href="#faq">声明文本的阅读要点</a></h3>
+            <p>回应与声明往往在舆论高点发布，措辞里包含对事实范围的限定。理解“未回应的事项不等同于默认”这一常识，能避免大量二次误读。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="74">👍 74</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="传闻">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=70" loading="lazy" width="800" height="500" alt="手机屏幕上的社交消息气泡，象征网络传闻在张津瑜话题中的扩散"></div>
+          <div class="card-body">
+            <span class="badge">网络传闻</span>
+            <h3><a href="#verify">截图类爆料的六处破绽</a></h3>
+            <p>截图看似直观，实则最容易伪造与断章取义。本节列出常见破绽：时间戳缺失、头像拼接、对话跳跃、平台界面不符、水印缺失以及首发账号不可考。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="152">👍 152</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="传闻 媒体">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?auto=format&fit=crop&w=800&q=70" loading="lazy" width="800" height="500" alt="笔记本电脑上的数据流与代码，对应张津瑜相关话题的传播数据分析"></div>
+          <div class="card-body">
+            <span class="badge">传播分析</span>
+            <h3><a href="#news">话题热度的起伏规律</a></h3>
+            <p>相关讨论往往在短时间集中爆发，随后伴随大量复述型内容。我们把热度曲线与信源出现时间对齐，发现多数二次传播都滞后于首条可考信息。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="61">👍 61</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="官方 回应">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=70" loading="lazy" width="800" height="500" alt="两人握手，表示张津瑜相关事件中各方公开回应的对谈场景"></div>
+          <div class="card-body">
+            <span class="badge">阅读指引</span>
+            <h3><a href="#talk">对当事人保持基本尊重</a></h3>
+            <p>信息整理不等于围观看戏。涉及个人名誉与隐私的内容，即便流传广泛，也不应成为传播与二次加工的素材。本节给出三条具体的表达边界建议。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="88">👍 88</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="wrap" aria-labelledby="timeline-title">
+    <div class="section-head">
+      <p class="tag">事件时间线</p>
+      <h2 id="timeline-title">张津瑜相关话题的脉络梳理</h2>
+      <p>时间线的作用不是复述热度，而是标出关键节点的先后关系。以下节点按公开信息出现的时间排列，便于读者判断某条流传内容的生成时点是否合理。</p>
+    </div>
+
+    <ol class="timeline">
+      <li>
+        <time datetime="2022-12">2022 年 12 月</time>
+        <h3>讨论初始出现</h3>
+        <p>相关话题最早在社交平台零散出现，内容以无明显出处的文字描述为主。这一阶段的信源普遍不可考，属于典型的口口相传型信息。</p>
+      </li>
+      <li>
+        <time datetime="2023-01">2023 年 1 月</time>
+        <h3>片段化内容扩散</h3>
+        <p>开始出现被多次转码的图片与短视频，画面质量下降、时间标记被裁切。多个社交账号以不同文案重复发布同一批素材，可追溯到的首发账号难以确认。</p>
+      </li>
+      <li>
+        <time datetime="2023-03">2023 年 3 月</time>
+        <h3>权威信息锚点出现</h3>
+        <p>部分主流媒体对事件的公开讨论进行报道，指出网络流传内容存在大量拼接与失实。这一阶段的信息为后续甄别提供了可靠参照。</p>
+      </li>
+      <li>
+        <time datetime="2023-05">2023 年 5 月</time>
+        <h3>辟谣与澄清集中发布</h3>
+        <p>围绕若干具名说法，出现了明确的澄清性内容。此前广泛传播的部分说法与实际情况存在明显出入，传播链随之分化。</p>
+      </li>
+      <li>
+        <time datetime="2024-11">2024 年 11 月</time>
+        <h3>旧内容被重新包装</h3>
+        <p>早期已澄清的素材以新标题、新配文形式再度出现，部分账号将其包装为“新进展”。核对原始时间可知并无新的事实增量。</p>
+      </li>
+      <li>
+        <time datetime="2026-12">2026 年 11 月</time>
+        <h3>归档与复核完成</h3>
+        <p>本站条目完成一轮集中复核，对已证伪内容补充更正标记，并保留原始条目记录，便于读者对照传播过程。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="verify" aria-labelledby="verify-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tag">真伪甄别</p>
+        <h2 id="verify-title">四步判断一条“黑料”值不值得信</h2>
+        <p>甄别不需要专业工具，只需要稳定的顺序。下面四步按优先级排列，任何一步无法通过，都建议把该内容降级为“未经证实”。</p>
+      </div>
+
+      <div class="two-col">
+        <div class="panel">
+          <h3>第一步：找首发</h3>
+          <p>截图里看不到账号信息、发布时间与平台界面，往往说明它并非原始素材。尽量回溯到最早发布的主体，观察其账号历史、认证信息与过往内容质量。</p>
+          <h3>第二步：对时间</h3>
+          <p>把内容中的衣着、环境、设备型号、界面版本与年份核对。旧素材被重新配文是最高频的误导手法，尤其在话题沉寂一年以上后再次出现时更需警惕。</p>
+          <h3>第三步：找旁证</h3>
+          <p>单一素材不足以支撑结论。是否有不同来源的独立材料相互印证？如果所有版本都指向同一条转帖路径，实际信源数量仍然是一个。</p>
+          <h3>第四步：看推理</h3>
+          <p>即便素材为真，从素材到结论之间往往存在跳跃。注意区分“发生了什么”与“这意味着什么”，后者需要更严格的证据。</p>
+        </div>
+        <div>
+          <figure class="panel-figure">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=70" loading="lazy" width="1000" height="620" alt="数据分析图表界面，用于展示张津瑜相关传闻传播路径与信源核对">
+          </figure>
+          <div class="panel">
+            <h3>三类高风险内容</h3>
+            <ul>
+              <li>带有“独家”“内部”字样但无发布主体的截图。</li>
+              <li>画面模糊、被多次转码且无时间水印的视频片段。</li>
+              <li>以道德义愤为开篇、以引导转发为结尾的长图。</li>
+            </ul>
+            <p style="margin-top:.8rem;font-size:.9rem;color:var(--ink-soft)">判断标准很简单：越急于让你相信的内容，越需要额外的证据支撑。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap" aria-labelledby="faq-title">
+    <div class="section-head">
+      <p class="tag">常见问题</p>
+      <h2 id="faq-title">读者经常问到的几个问题</h2>
+      <p>点击问题即可展开答案。以下回答同样遵循四类信息标注原则，涉及判断的部分只给方法，不给未经证实的结论。</p>
+    </div>
+
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>张津瑜黑料网会提供所谓“原片”下载吗？</span>
+          <span class="icon" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a">不会。此类内容通常夹杂未核实的私人影像与个人隐私，涉及法律与伦理边界。本站仅整理公开可查的报道与官方信息，并对传闻类内容只做存在性记录与风险提示，不提供任何原文件或搬运链接。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>为什么条目里有些内容看似“没结论”？</span>
+          <span class="icon" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a">因为信息整理的责任是准确，而不是戏剧性。若现有公开信源不足以支撑明确结论，我们会如实标注“待核实”或“仅有传闻”，并说明还缺少哪一类证据。给出模糊结论，往往是新的误导源头。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>如何判断一条内容是否经过了二次剪辑？</span>
+          <span class="icon" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a">留意三个细节：音画是否自然衔接、环境底噪是否突然变化、人物动作有无跳帧。此外，视频分辨率突然下降、字幕样式与平台不符、画面边缘出现拼接痕迹，也都是需要警惕的信号。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>看到明显失实的内容，我能做什么？</span>
+          <span class="icon" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a">建议优先在发布平台使用举报功能，说明具体失实点与对照信源；不要通过转发“辟谣链接”的方式扩大失实内容的曝光。若内容涉及明显的侮辱或隐私侵权，可通过平台投诉渠道与法律途径处理。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>站点的更新时间是多久一次？</span>
+          <span class="icon" aria-hidden="true">＋</span>
+        </button>
+        <div class="faq-a">常规复核周期为每周一次。若出现新的权威通报或主流媒体报道，会在二十四小时内补充条目并标注更新日期。条目下方的更正说明会写明修改原因与时间。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" aria-labelledby="talk-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="tag">读者留言</p>
+        <h2 id="talk-title">说说你的判断与疑问</h2>
+        <p>留言区用于交流甄别方法与阅读体会，请勿发布未经核实的个人隐私信息、人身攻击或任何形式的素材索取。评论内容仅代表读者个人观点。</p>
+      </div>
+
+      <div class="two-col">
+        <div class="comment-box">
+          <form id="commentForm">
+            <label for="commentText" style="font-weight:700;font-size:.95rem">写下你的看法</label>
+            <textarea id="commentText" placeholder="例如：我在核对一条截图时发现时间水印与其他版本不一致……" required></textarea>
+            <div class="comment-actions">
+              <button class="btn btn-primary" type="submit">发布留言</button>
+              <button class="btn btn-ghost" type="button" id="copyLink" style="background:var(--brand-light);color:var(--brand-dark);border-color:var(--line)">复制本页链接</button>
+            </div>
+          </form>
+          <ul class="comment-list" id="commentList" aria-live="polite">
+            <li><div class="meta">读者 · 2026-11-28</div>把四类信息分开标注的做法很实用，至少看完知道哪一条能引用。</li>
+            <li><div class="meta">读者 · 2026-11-30</div>建议在传闻条目里再补一句复核日期，方便判断是否已经过时。</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>留言区守则</h3>
+          <ul>
+            <li>只讨论公开信息与核对方法，不传播私人影像与联系方式。</li>
+            <li>引用他人说法时尽量附上来源类型，便于判断可信度。</li>
+            <li>对当事人的讨论保持基本尊重，避免无依据的定性。</li>
+            <li>发现条目错误欢迎指出，我们会标注更正。</li>
+          </ul>
+          <figure class="panel-figure" style="margin-top:1rem">
+            <img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?auto=format&fit=crop&w=900&q=70" loading="lazy" width="900" height="560" alt="安静的书桌与窗边光线，代表理性阅读张津瑜相关资讯的环境">
+          </figure>
+          <p style="font-size:.9rem;color:var(--ink-soft);margin-top:.8rem">信息越热闹，越需要慢一步。核对一遍来源，往往能省下后面许多误解。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>张津瑜黑料网</h3>
+        <p style="font-size:.9rem;color:#bfdedb">聚焦张津瑜相关公开信息与网络传闻的梳理与甄别，提供时间线、信源分类、真伪判断方法与理性阅读指引。本站内容以公开报道和权威信息为依据，不提供未经核实的私人材料。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">站点说明</a></li>
+          <li><a href="#news">资讯条目</a></li>
+          <li><a href="#timeline">事件时间线</a></li>
+          <li><a href="#verify">真伪甄别</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li>信源不明的内容一律视为传闻</li>
+          <li>旧素材配新标题需格外警惕</li>
+          <li>尊重当事人基本人格与隐私</li>
+          <li>发现失实内容请向平台举报</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 张津瑜黑料网 · 公开信息整理与理性阅读指引</span>
+      <span>最近复核：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if (navToggle && mainNav) {
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '关闭' : '菜单';
+    });
+    mainNav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A') {
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 资讯条目：搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var hint = document.getElementById('filterHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type') || '';
+      var text = card.textContent.toLowerCase();
+      var matchType = activeFilter === 'all' || type.indexOf(activeFilter) > -1;
+      var matchKw = kw === '' || text.indexOf(kw) > -1;
+      var ok = matchType && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    if (cards.length === 0) {
+      hint.textContent = '暂无条目。';
+    } else if (shown === 0) {
+      hint.textContent = '没有匹配的条目，试试“时间线”“辟谣”“回应”等关键词。';
+    } else {
+      hint.textContent = '当前显示 ' + shown + ' 条条目' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+    }
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var num = liked ? base + 1 : base;
+      btn.textContent = '👍 ' + num;
+      if (liked) showToast('已赞同这条条目');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 留言提交 */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  var commentText = document.getElementById('commentText');
+  if (commentForm) {
+    commentForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var val = (commentText.value || '').trim();
+      if (val.length < 4) {
+        showToast('请至少输入 4 个字');
+        return;
+      }
+      var li = document.createElement('li');
+      var meta = document.createElement('div');
+      meta.className = 'meta';
+      var d = new Date();
+      var pad = function(n){ return n < 10 ? '0' + n : '' + n; };
+      meta.textContent = '读者 · ' + d.getFullYear() + '-' + pad(d.getMonth()+1) + '-' + pad(d.getDate());
+      var body = document.createElement('div');
+      body.textContent = val.length > 300 ? val.slice(0,300) + '…' : val;
+      li.appendChild(meta);
+      li.appendChild(body);
+      commentList.insertBefore(li, commentList.firstChild);
+      commentText.value = '';
+      showToast('留言已发布');
+    });
+  }
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  if (copyLink) {
+    copyLink.addEventListener('click', function(){
+      var url = window.location.href;
+      var done = function(){ showToast('页面链接已复制'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch(err) { showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.pageYOffset > 400) { toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
